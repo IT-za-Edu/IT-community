@@ -17,3 +17,6 @@
 - [Telegram-чат](https://t.me/KrdDotNetCommunity) - https://t.me/KrdDotNetCommunity
 - [VK](https://vk.com/KrdDotNet) - https://vk.com/KrdDotNet
 - [Meetup](https://www.meetup.com/KrdDotNet) - https://www.meetup.com/KrdDotNet
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_krasnodar) - https://t.me/coffeecode_krasnodar

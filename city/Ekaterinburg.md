@@ -14,3 +14,6 @@
 - [Telegram-чат](https://t.me/EkbDotNetCommunity) - https://t.me/EkbDotNetCommunity
 - [Telegram-канал](https://t.me/EkbDotNet) - https://t.me/EkbDotNet
 - [VK](https://vk.com/EkbDotNet) - https://vk.com/EkbDotNet
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_ekaterinburg) - https://t.me/coffeecode_ekaterinburg

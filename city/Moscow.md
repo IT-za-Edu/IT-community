@@ -21,3 +21,6 @@
 - [Telegram-чат](https://t.me/MskDotNet) - https://t.me/MskDotNet
 - [VK](https://vk.com/MskDotNet) - https://vk.com/MskDotNet
 - [Twitter](https://twitter.com/MskDotNet) - https://twitter.com/MskDotNet
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_moscow) - https://t.me/coffeecode_moscow

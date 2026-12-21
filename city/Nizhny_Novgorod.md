@@ -31,3 +31,6 @@
 
 ## PythoNN
 - [Telegram-чат](https://t.me/pytho_nn) - https://t.me/pytho_nn
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_nizhny_novgorod) - https://t.me/coffeecode_nizhny_novgorod

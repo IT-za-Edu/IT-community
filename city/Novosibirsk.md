@@ -14,3 +14,6 @@
 ## DOTNET.RU НОВОСИБИРСК
 - [VK](https://vk.com/NskDotNet) - https://vk.com/NskDotNet
 - [Meetup](https://www.meetup.com/NskDotNet/) - https://www.meetup.com/NskDotNet/
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_novosibirsk) - https://t.me/coffeecode_novosibirsk

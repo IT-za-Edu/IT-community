@@ -88,6 +88,12 @@
 
 - [DOTNET.RU](DOTNET.RU/dotnet_ru.md)
 
+## Coffee&Code
+
+- [Городские чаты](https://github.com/CoffeeCodeTeam/city-chats)
+- [Анонсы встреч](https://t.me/coffeecode)
+- [Общий чат](https://t.me/ChatCoffeeCode)
+
 Похожие списки:
 - https://github.com/Hexlet/ru-local-communities
 - https://dev.by/news/400-it-communities-by-standuply

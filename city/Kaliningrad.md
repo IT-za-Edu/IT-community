@@ -29,3 +29,6 @@
 
 ## Design KLD
 - [Telegram-чат](https://t.me/designkld) - https://t.me/designkld
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_kaliningrad) - https://t.me/coffeecode_kaliningrad

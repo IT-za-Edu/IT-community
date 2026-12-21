@@ -53,3 +53,6 @@
 - [VK](https://vk.com/pmclubvrn) - https://vk.com/pmclubvrn
 - [Facebook](https://www.facebook.com/PMClubVRN/) - https://www.facebook.com/PMClubVRN/
 - [YouTube](https://www.youtube.com/channel/UCXR6NS3fJORl19anToDzHpQ) - https://www.youtube.com/channel/UCXR6NS3fJORl19anToDzHpQ
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_voronezh) - https://t.me/coffeecode_voronezh
