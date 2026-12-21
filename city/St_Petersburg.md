@@ -21,3 +21,6 @@
 - [VK](https://vk.com/SpbDotNet) - https://vk.com/SpbDotNet
 - [Twitter](https://twitter.com/SpbDotNet) - https://twitter.com/SpbDotNet
 - [Meetup](https://www.meetup.com/SpbDotNet/) - https://www.meetup.com/SpbDotNet/
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_spb) - https://t.me/coffeecode_spb

@@ -70,3 +70,6 @@
 - [YouTube](https://www.youtube.com/c/BelarusKUG) - https://www.youtube.com/c/BelarusKUG
 - [Twitter](https://twitter.com/BelarusKUG) - https://twitter.com/BelarusKUG
 - [GitHub](https://github.com/BelarusKUG) - https://github.com/BelarusKUG
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_minsk) - https://t.me/coffeecode_minsk

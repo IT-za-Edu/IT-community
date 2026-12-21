@@ -30,3 +30,6 @@
 ### Kotlin Rostov User Group
 - [Telegram-чат](https://t.me/rndkotlin) - https://t.me/rndkotlin
 - [VK](https://vk.com/rndkotlin) - https://vk.com/rndkotlin
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_rostov) - https://t.me/coffeecode_rostov

@@ -15,3 +15,6 @@
 - [Telegram-чат](https://t.me/KznDotNetChat) - https://t.me/KznDotNetChat
 - [Telegram-канал](https://t.me/KznDotNet) - https://t.me/KznDotNet
 - [VK](https://vk.com/KznDotNet) - https://vk.com/KznDotNet
+
+## Coffee&Code
+- [Telegram-чат](https://t.me/coffeecode_kazan) - https://t.me/coffeecode_kazan
